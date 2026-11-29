@@ -103,7 +103,7 @@ function footer(c) {
       </div>
     </div>
     <div class="wrap footer-bottom">
-      <p class="footer-legal">© 2026 ${e(LEGAL.company)} · ${e(t.footer.legal)} ${e(LEGAL.address)} · ${e(t.footer.vat)} ${LEGAL.vat} · ${t.footer.rea} ${LEGAL.rea} · ${t.footer.pec} <a href="mailto:${LEGAL.pec}">${LEGAL.pec}</a> · <a href="${href(PAGES.privacy)}">${e(t.footer.privacy)}</a></p>
+      <p class="footer-legal">© 2026 ${e(LEGAL.company)} · ${e(t.footer.legal)} ${e(LEGAL.address)} · ${e(t.footer.vat)} ${LEGAL.vat} · ${t.footer.rea} ${LEGAL.rea} · ${t.footer.pec} <a href="mailto:${LEGAL.pec}">${LEGAL.pec}</a> · CIN ${LEGAL.cin} · <a href="${href(PAGES.privacy)}">${e(t.footer.privacy)}</a></p>
     </div>
   </footer>`;
 }
@@ -295,6 +295,7 @@ function baseJsonLd(c) {
     legalName: LEGAL.company,
     vatID: 'IT' + LEGAL.vat,
     taxID: LEGAL.vat,
+    identifier: { '@type': 'PropertyValue', propertyID: 'CIN', value: LEGAL.cin },
     email: REQUEST_EMAIL,
     url: SITE_URL + c.lang.path,
     image: [SITE_URL + 'assets/img/og/home.jpg', SITE_URL + 'assets/img/og/ristorante.jpg'],
@@ -451,6 +452,7 @@ export function apartment(c, a) {
             <div><dt>${e(p.size)}</dt><dd>${a.size} m²</dd></div>
             <div><dt>${e(p.beds)}</dt><dd>${a.beds}</dd></div>
             <div><dt>${e(p.rooms)}</dt><dd>${e(rooms)}</dd></div>
+            <div><dt>CIN</dt><dd>${LEGAL.cin}</dd></div>
           </dl>
           <ul class="checklist">${t.apartments.good.map((s) => `<li>${e(s)}</li>`).join('')}</ul>
           <a class="btn btn-accent btn-block" href="${requestHref(c, a)}">${e(p.cta)}</a>
@@ -492,6 +494,7 @@ export function apartment(c, a) {
     occupancy: { '@type': 'QuantitativeValue', maxValue: a.beds },
     petsAllowed: true,
     amenityFeature: t.apartments.services.map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
+    identifier: { '@type': 'PropertyValue', propertyID: 'CIN', value: LEGAL.cin },
     containedInPlace: { '@id': BUSINESS_ID },
   };
   return layout(c, { title: fill(p.metaTitle, vars), description: fill(p.metaDescription, vars), og: `assets/img/og/${a.slug}.jpg`, hero: a.photos[0].src, body, jsonld, crumbs: [[t.nav.apartments, PAGES.apartments], [a.name, PAGES.apartments + a.slug + '/']] });
