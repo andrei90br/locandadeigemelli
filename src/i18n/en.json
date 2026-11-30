@@ -52,7 +52,12 @@
       "sending": "Sending…",
       "back": "Back to home",
       "imgError": "Photo not available"
-    }
+    },
+    "phone": "Phone",
+    "mobile": "Mobile",
+    "callTitle": "Or give us a call",
+    "callLandline": "Call the landline",
+    "callMobile": "Call the mobile"
   },
   "footer": {
     "stay": "Stay",

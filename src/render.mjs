@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { MENU_SECTIONS, DRINKS, price } from './menu.mjs';
-import { LEGAL, MENU_PDF, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES } from './data.mjs';
+import { LEGAL, MENU_PDF, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, PHONE, MOBILE, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES } from './data.mjs';
 
 export const e = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -24,6 +24,16 @@ export function context(lang, t, pagePath) {
 
 const aptHref = (c, a) => c.href(`${PAGES.apartments}${a.slug}/`);
 const requestHref = (c, a) => c.href(PAGES.request) + (a ? `?apt=${encodeURIComponent(a.name)}` : '');
+const PHONE_ICON = '<svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>';
+// Pulsanti "Chiama" per fisso e cellulare. block = a tutta larghezza (colonne laterali).
+function callButtons(c, { block = false, center = false } = {}) {
+  const cm = c.t.common;
+  const btn = (n, label, aria) => `<a class="btn btn-outline btn-sm btn-call${block ? ' btn-block' : ''}" href="tel:${n.tel}" aria-label="${e(aria)} ${n.display}">${PHONE_ICON}<span>${e(label)} ${n.display}</span></a>`;
+  return `<div class="actions call-actions${center ? ' center' : ''}">
+            ${btn(PHONE, cm.phone, cm.callLandline)}
+            ${btn(MOBILE, cm.mobile, cm.callMobile)}
+          </div>`;
+}
 const waHref = (c) => `https://wa.me/${WHATSAPP.number}?text=${encodeURIComponent(c.t.restaurant.book.waText)}`;
 // Attributi con i messaggi d'errore dei moduli (letti da main.js).
 const formMsgs = (c) => Object.entries(c.t.common.form).map(([k, v]) => `data-msg-${k}="${e(v)}"`).join(' ');
@@ -76,6 +86,7 @@ function footer(c) {
       <div class="footer-brand">
         <img src="${c.root}assets/img/logo.svg" alt="La Locanda dei Gemelli" width="539" height="568" loading="lazy">
         <p>${e(t.common.address)}</p>
+        <p class="footer-phones">${e(t.common.phone)} <a href="tel:${PHONE.tel}">${PHONE.display}</a><br>${e(t.common.mobile)} <a href="tel:${MOBILE.tel}">${MOBILE.display}</a></p>
         <p class="footer-maps"><a href="${MAPS_URL}" target="_blank" rel="noopener">${e(t.common.map)}</a> · <a href="${DIRECTIONS_URL}" target="_blank" rel="noopener">${e(t.common.directions)}</a></p>
         <p class="footer-season">${e(t.common.season)}</p>
       </div>
@@ -301,6 +312,7 @@ function baseJsonLd(c) {
     taxID: LEGAL.vat,
     identifier: { '@type': 'PropertyValue', propertyID: 'CIN', value: LEGAL.cin },
     email: REQUEST_EMAIL,
+    telephone: PHONE.tel,
     url: SITE_URL + c.lang.path,
     image: [SITE_URL + 'assets/img/og/home.jpg', SITE_URL + 'assets/img/og/ristorante.jpg'],
     servesCuisine: ['Trentina', 'Italiana', 'Pizza'],
@@ -379,6 +391,7 @@ ${feature(c, h.dine, c.href(PAGES.restaurant), IMG.restaurant, true)}
           <h2>${e(h.where.title)}</h2>
           <p>${e(h.where.text)}</p>
           <address>${e(t.common.address)}</address>
+          ${callButtons(c)}
           <div class="actions">
             <a class="btn btn-outline" href="${DIRECTIONS_URL}" target="_blank" rel="noopener">${e(t.common.directions)}</a>
             <a class="link-arrow" href="${MAPS_URL}" target="_blank" rel="noopener">${e(t.common.map)}</a>
@@ -577,6 +590,8 @@ export function restaurant(c) {
             <a class="btn btn-outline" href="${waHref(c)}" target="_blank" rel="noopener">${e(r.book.whatsapp)}</a>
           </div>
           <p class="wa-number">WhatsApp: <a href="${waHref(c)}" target="_blank" rel="noopener">${WHATSAPP.display}</a></p>
+          <p class="call-title">${e(t.common.callTitle)}</p>
+          ${callButtons(c)}
           <address>${e(t.common.address)}</address>
           <a class="link-arrow" href="${DIRECTIONS_URL}" target="_blank" rel="noopener">${e(t.common.directions)}</a>
           <a class="link-arrow" href="${MAPS_URL}" target="_blank" rel="noopener">${e(t.common.map)}</a>
@@ -651,6 +666,7 @@ ${MENU_SECTIONS.map(section).join('\n')}
           <a class="btn btn-accent" href="${c.href(PAGES.restaurant)}#tavolo">${e(t.nav.table)}</a>
           <a class="btn btn-outline" href="${waHref(c)}" target="_blank" rel="noopener">${e(t.restaurant.book.whatsapp)}</a>
         </div>
+        ${callButtons(c, { center: true })}
       </div>
     </section>`;
   const offer = (n) => ({ '@type': 'Offer', price: n.toFixed(2), priceCurrency: 'EUR' });
@@ -733,6 +749,8 @@ function tableForm(c) {
           <p>${e(t.restaurant.book.text)}</p>
           <a class="btn btn-outline btn-block" href="${waHref(c)}" target="_blank" rel="noopener">${e(t.restaurant.book.whatsapp)}</a>
           <p class="wa-number">${WHATSAPP.display}</p>
+          <p class="call-title">${e(t.common.callTitle)}</p>
+          ${callButtons(c, { block: true })}
         </aside>
       </div>
     </section>`;
@@ -869,6 +887,8 @@ export function request(c) {
           <ul class="checklist">${[...q.aside, ...t.apartments.good.slice(0, 2)].map((s) => `<li>${e(s)}</li>`).join('')}</ul>
           <p class="payment-note">${e(q.paymentNote)}</p>
           <p class="hours-season">${e(t.common.season)}</p>
+          <p class="call-title">${e(t.common.callTitle)}</p>
+          ${callButtons(c, { block: true })}
           <address>${e(t.common.address)}</address>
           <a class="link-arrow" href="${DIRECTIONS_URL}" target="_blank" rel="noopener">${e(t.common.directions)}</a>
         </aside>

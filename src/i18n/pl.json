@@ -52,7 +52,12 @@
       "sending": "Wysyłanie…",
       "back": "Wróć na stronę główną",
       "imgError": "Zdjęcie niedostępne"
-    }
+    },
+    "phone": "Telefon",
+    "mobile": "Komórka",
+    "callTitle": "Możesz też zadzwonić",
+    "callLandline": "Zadzwoń na numer stacjonarny",
+    "callMobile": "Zadzwoń na komórkę"
   },
   "footer": {
     "stay": "Pobyt",

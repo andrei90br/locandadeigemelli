@@ -52,7 +52,12 @@
       "sending": "Invio in corso…",
       "back": "Torna alla home",
       "imgError": "Foto non disponibile"
-    }
+    },
+    "phone": "Telefono",
+    "mobile": "Cellulare",
+    "callTitle": "Oppure chiamaci",
+    "callLandline": "Chiama il numero fisso",
+    "callMobile": "Chiama il cellulare"
   },
   "footer": {
     "stay": "Soggiorno",

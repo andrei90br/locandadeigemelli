@@ -11,6 +11,9 @@ export const REQUEST_EMAIL = 'lalocandadeigemelli@gmail.com';
 export const FORM_ACTION = 'https://formsubmit.co/13802eca47949a67250f250a5d93c320';
 // Cellulare per le richieste di tavolo su WhatsApp (da Andrei, 2026-11-28).
 export const WHATSAPP = { number: '393289839761', display: '+39 328 983 9761' };
+// Numeri da chiamare (pulsanti tel:): fisso (da Andrei, 2026-11-30) e cellulare (lo stesso di WhatsApp).
+export const PHONE = { tel: '+390463812059', display: '+39 0463 812059' };
+export const MOBILE = { tel: '+' + WHATSAPP.number, display: WHATSAPP.display };
 // Scheda Google Business Profile "La Locanda dei Gemelli" (CID dalla scheda creata il 2026-11-26).
 export const GOOGLE_PLACE_URL = 'https://maps.google.com/?cid=524019156597058033';
 export const MAPS_URL = GOOGLE_PLACE_URL;
