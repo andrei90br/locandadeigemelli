@@ -463,3 +463,7 @@ address + .link-arrow { display: inline-block; margin-top: .6em; }
 .btn-call { letter-spacing: .08em; }
 .btn-call .icon { flex: none; }
 .footer-phones a { white-space: nowrap; }
+/* Pulsanti Chiama sulla foto della home */
+.hero-call { margin: 1.6em 0 0; }
+.btn-call-hero { border-color: rgba(255,255,255,.85); color: var(--white); background: rgba(0,0,0,.25); }
+.btn-call-hero:hover { background: var(--white); color: var(--ink); }
