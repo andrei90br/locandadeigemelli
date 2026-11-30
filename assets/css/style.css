@@ -463,7 +463,23 @@ address + .link-arrow { display: inline-block; margin-top: .6em; }
 .btn-call { letter-spacing: .08em; }
 .btn-call .icon { flex: none; }
 .footer-phones a { white-space: nowrap; }
-/* Pulsanti Chiama sulla foto della home */
-.hero-call { margin: 1.6em 0 0; }
-.btn-call-hero { border-color: rgba(255,255,255,.85); color: var(--white); background: rgba(0,0,0,.25); }
-.btn-call-hero:hover { background: var(--white); color: var(--ink); }
+
+/* Pulsanti Chiama nella barra in alto (fisso e cellulare) */
+.header-calls { display: flex; gap: 8px; flex-shrink: 0; }
+.header-call { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; color: var(--white); text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+.header-call:hover, .header-call:focus-visible { background: var(--white); color: var(--ink); border-color: var(--white); }
+@media (max-width: 1180px) {
+  .header-calls { order: 1; margin-left: auto; }
+  .header-cta { order: 2; margin-left: 0; }
+  .menu-toggle { order: 3; }
+}
+@media (max-width: 520px) {
+  .header-calls { gap: 6px; }
+  .header-call { width: 38px; height: 38px; }
+}
+@media (min-width: 1181px) and (max-width: 1400px) {
+  .header-inner { gap: 16px; }
+  .nav { gap: 14px; }
+  .header-calls { gap: 6px; }
+  .header-call { width: 40px; height: 40px; }
+}
