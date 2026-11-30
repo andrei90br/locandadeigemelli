@@ -63,7 +63,7 @@
     "stay": "Wohnen",
     "dine": "Essen",
     "discover": "Entdecken",
-    "hours": "Restaurant 12–14:30 und 17:30–22 Uhr · Pizzeria 17:30–22:30 Uhr · Dienstag Ruhetag",
+    "hours": "Restaurant 12–14:30 und 17:30–22 Uhr · Pizzeria 12–14:30 und 17:30–22:30 Uhr · Dienstag Ruhetag",
     "legal": "Firmensitz",
     "vat": "Steuernr. und USt-IdNr.",
     "rea": "REA",
@@ -90,7 +90,7 @@
       },
       {
         "title": "Restaurant & Pizzeria",
-        "text": "Restaurant mittags und abends, Pizzeria am Abend"
+        "text": "Restaurant und Pizzeria mittags und abends"
       },
       {
         "title": "Regional",
@@ -115,7 +115,7 @@
     "dine": {
       "eyebrow": "Essen",
       "title": "Echte Trentiner Küche. Pizza von der Meisterin.",
-      "text": "Mittags und abends Gerichte nach den Rezepten des Val di Sole, mit Zutaten aus unseren Tälern. Am Abend die Pizza von Barbara, unserer Meisterpizzaiola. Offen für alle, nicht nur für unsere Gäste.",
+      "text": "Mittags und abends Gerichte nach den Rezepten des Val di Sole, mit Zutaten aus unseren Tälern. Auch mittags die Pizza von Barbara, unserer Meisterpizzaiola. Offen für alle, nicht nur für unsere Gäste.",
       "cta": "Das Restaurant entdecken"
     },
     "exp": {
@@ -239,7 +239,7 @@
       "eyebrow": "Die Pizzeria",
       "title": "Pizza ist ein Handwerk. Barbara beherrscht es.",
       "text": "Jede Pizza kommt aus den Händen von Barbara, unserer Meisterpizzaiola. Sorgfältig zubereiteter Teig, hochwertige saisonale Zutaten, durchdachte Kombinationen. Sie finden die Klassiker, die Sie lieben, und Kreationen aus unserer eigenen Küche.",
-      "hours": "Jeden Abend 17:30 – 22:30 Uhr, außer dienstags"
+      "hours": "Mittag 12:00 – 14:30 · Abend 17:30 – 22:30 Uhr, außer dienstags"
     },
     "services": {
       "eyebrow": "Mehr als Abendessen",

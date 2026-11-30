@@ -245,7 +245,7 @@ function hoursBox(c) {
             <h3>${e(t.hoursTitle)}</h3>
             <dl>
               <div><dt>${e(t.restaurant)}</dt><dd>12:00 – 14:30<br>17:30 – 22:00</dd></div>
-              <div><dt>${e(t.pizzeria)}</dt><dd>17:30 – 22:30</dd></div>
+              <div><dt>${e(t.pizzeria)}</dt><dd>12:00 – 14:30<br>17:30 – 22:30</dd></div>
               <div class="closed"><dt>${e(t.closedDay)}</dt><dd>${e(t.closed)}</dd></div>
             </dl>
             <p class="hours-season">${e(t.season)}</p>
@@ -281,7 +281,7 @@ function breadcrumbs(c, crumbs) {
 const BUSINESS_ID = SITE_URL + '#locanda';
 
 // Orari solo nelle due stagioni (dicembre–aprile, giugno–ottobre): la stagione in corso e la successiva,
-// calcolate alla data della build. Chiuso il martedì; pizzeria fino alle 22:30.
+// calcolate alla data della build. Chiuso il martedì; pizzeria a pranzo e cena, fino alle 22:30.
 function openingHours(now = new Date()) {
   const y = now.getUTCFullYear();
   const seasons = [

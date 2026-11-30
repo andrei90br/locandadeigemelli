@@ -63,7 +63,7 @@
     "stay": "Soggiorno",
     "dine": "Ristorazione",
     "discover": "Scopri",
-    "hours": "Ristorante 12–14:30 e 17:30–22 · Pizzeria 17:30–22:30 · Chiuso il martedì",
+    "hours": "Ristorante 12–14:30 e 17:30–22 · Pizzeria 12–14:30 e 17:30–22:30 · Chiuso il martedì",
     "legal": "Sede legale",
     "vat": "C.F. e P.IVA",
     "rea": "REA",
@@ -90,7 +90,7 @@
       },
       {
         "title": "Ristorante e pizzeria",
-        "text": "Ristorante a pranzo e a cena, pizzeria la sera"
+        "text": "Ristorante e pizzeria a pranzo e a cena"
       },
       {
         "title": "Prodotti del territorio",
@@ -115,7 +115,7 @@
     "dine": {
       "eyebrow": "Ristorazione",
       "title": "Cucina trentina vera. Pizza da maestra.",
-      "text": "A pranzo e a cena, piatti della tradizione solandra con gli ingredienti delle nostre valli. La sera, la pizza di Barbara, la nostra maestra pizzaiola. Aperto a tutti, non solo agli ospiti.",
+      "text": "A pranzo e a cena, piatti della tradizione solandra con gli ingredienti delle nostre valli. Anche a pranzo, la pizza di Barbara, la nostra maestra pizzaiola. Aperto a tutti, non solo agli ospiti.",
       "cta": "Scopri il ristorante"
     },
     "exp": {
@@ -239,7 +239,7 @@
       "eyebrow": "La pizzeria",
       "title": "La pizza è un mestiere. Barbara lo sa.",
       "text": "Ogni pizza esce dalle mani di Barbara, la nostra maestra pizzaiola. Impasti curati, ingredienti di stagione e di qualità, abbinamenti studiati. Trovi le classiche che ami e le combinazioni nate nella nostra cucina.",
-      "hours": "Tutte le sere 17:30 – 22:30, martedì escluso"
+      "hours": "Pranzo 12:00 – 14:30 · Cena 17:30 – 22:30, martedì escluso"
     },
     "services": {
       "eyebrow": "Oltre la cena",
