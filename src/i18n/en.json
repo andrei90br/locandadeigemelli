@@ -11,7 +11,8 @@
     "open": "Open menu",
     "request": "Request availability",
     "close": "Close menu",
-    "table": "Book a table"
+    "table": "Book a table",
+    "menu": "Menu"
   },
   "booking": {
     "label": "Request apartment availability",
@@ -522,5 +523,35 @@
         ]
       }
     ]
+  },
+  "menu": {
+    "meta": {
+      "title": "Restaurant & Pizzeria Menu | Locanda dei Gemelli, Dimaro",
+      "description": "The menu of Locanda dei Gemelli in Dimaro Folgarida: Trentino dishes, burgers, Tortei menu, classic and special pizzas and drinks, with prices."
+    },
+    "eyebrow": "Restaurant & Pizzeria",
+    "title": "The menu",
+    "lead": "Trentino starters, first and main courses, burgers, a children’s menu, the Tortei menu, classic and special pizzas and drinks. All prices are in euros.",
+    "jump": "Jump to section",
+    "pdf": "Download the menu (PDF)",
+    "pdfNote": "PDF in Italian and English",
+    "storyEyebrow": "About us",
+    "story": [
+      "La Locanda dei Gemelli was born from a family story of passion, sacrifice and love for good food.",
+      "We are twin brothers: alike because we grew up together, but different in character and in the way we see things. And it is exactly this difference that makes us special.",
+      "We chose to create a small family-run restaurant where every guest can feel at home, among smiles, genuine food and dishes made with heart.",
+      "And then there is our mum, the heart of our kitchen: the dishes we bring to the table come from her hands, her passion and her love. Because, as everyone knows, mum’s cooking always has something special!"
+    ],
+    "storySign": "Welcome to our family!",
+    "setPrice": "Menu price",
+    "allergens": "Allergies or intolerances? Please ask our staff which allergens each dish contains.",
+    "bookTitle": "Book your table",
+    "bookText": "Message us on WhatsApp or fill in the request form and we will confirm your table as soon as we can. We are closed on Tuesdays.",
+    "teaser": {
+      "eyebrow": "The menu",
+      "title": "What’s on the table",
+      "text": "Trentino starters, first and main courses, house burgers, a children’s menu, the Tortei menu and more than thirty pizzas: classic, filled and special. All with prices.",
+      "cta": "See the menu"
+    }
   }
 }

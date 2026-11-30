@@ -73,6 +73,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/"/>
   </url>
   <url>
+    <loc>https://locandadeigemelli.com/ristorante/menu/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://locandadeigemelli.com/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://locandadeigemelli.com/en/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://locandadeigemelli.com/de/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://locandadeigemelli.com/pl/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/menu/"/>
+  </url>
+  <url>
     <loc>https://locandadeigemelli.com/val-di-sole/</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://locandadeigemelli.com/val-di-sole/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://locandadeigemelli.com/en/val-di-sole/"/>
@@ -167,6 +175,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://locandadeigemelli.com/de/ristorante/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://locandadeigemelli.com/pl/ristorante/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/"/>
+  </url>
+  <url>
+    <loc>https://locandadeigemelli.com/en/ristorante/menu/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://locandadeigemelli.com/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://locandadeigemelli.com/en/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://locandadeigemelli.com/de/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://locandadeigemelli.com/pl/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/menu/"/>
   </url>
   <url>
     <loc>https://locandadeigemelli.com/en/val-di-sole/</loc>
@@ -265,6 +281,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/"/>
   </url>
   <url>
+    <loc>https://locandadeigemelli.com/de/ristorante/menu/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://locandadeigemelli.com/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://locandadeigemelli.com/en/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://locandadeigemelli.com/de/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://locandadeigemelli.com/pl/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/menu/"/>
+  </url>
+  <url>
     <loc>https://locandadeigemelli.com/de/val-di-sole/</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://locandadeigemelli.com/val-di-sole/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://locandadeigemelli.com/en/val-di-sole/"/>
@@ -359,6 +383,14 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://locandadeigemelli.com/de/ristorante/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://locandadeigemelli.com/pl/ristorante/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/"/>
+  </url>
+  <url>
+    <loc>https://locandadeigemelli.com/pl/ristorante/menu/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://locandadeigemelli.com/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://locandadeigemelli.com/en/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://locandadeigemelli.com/de/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://locandadeigemelli.com/pl/ristorante/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://locandadeigemelli.com/ristorante/menu/"/>
   </url>
   <url>
     <loc>https://locandadeigemelli.com/pl/val-di-sole/</loc>

@@ -1,7 +1,8 @@
 // Layout e pagine del sito. Ogni funzione riceve il contesto della lingua e restituisce HTML.
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { LEGAL, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES } from './data.mjs';
+import { MENU_SECTIONS, DRINKS, price } from './menu.mjs';
+import { LEGAL, MENU_PDF, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES } from './data.mjs';
 
 export const e = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -31,7 +32,9 @@ function header(c) {
   const { t, href } = c;
   // CTA principale: sulla pagina ristorante prenota un tavolo, nella scheda appartamento lo preseleziona.
   const apt = APARTMENTS.find((a) => c.pagePath === `${PAGES.apartments}${a.slug}/`);
-  const cta = c.pagePath === PAGES.restaurant ? ['#tavolo', t.nav.table] : [requestHref(c, apt), t.nav.request];
+  const cta = c.pagePath === PAGES.restaurant ? ['#tavolo', t.nav.table]
+    : c.pagePath === PAGES.menu ? [href(PAGES.restaurant) + '#tavolo', t.nav.table]
+    : [requestHref(c, apt), t.nav.request];
   const nav = [
     ['apartments', PAGES.apartments],
     ['restaurant', PAGES.restaurant],
@@ -87,6 +90,7 @@ function footer(c) {
         <p class="footer-title">${e(t.footer.dine)}</p>
         <ul class="footer-links">
           <li><a href="${href(PAGES.restaurant)}">${e(t.nav.restaurant)}</a></li>
+          <li><a href="${href(PAGES.menu)}">${e(t.nav.menu)}</a></li>
           <li><a href="${href(PAGES.restaurant)}#tavolo">${e(t.footer.table)}</a></li>
           <li><a href="${waHref(c)}" target="_blank" rel="noopener">${e(t.footer.whatsapp)}: ${WHATSAPP.display}</a></li>
         </ul>
@@ -300,6 +304,7 @@ function baseJsonLd(c) {
     url: SITE_URL + c.lang.path,
     image: [SITE_URL + 'assets/img/og/home.jpg', SITE_URL + 'assets/img/og/ristorante.jpg'],
     servesCuisine: ['Trentina', 'Italiana', 'Pizza'],
+    hasMenu: SITE_URL + c.lang.path + PAGES.menu,
     numberOfRooms: APARTMENTS.length,
     petsAllowed: true,
     checkinTime: '14:00',
@@ -536,6 +541,18 @@ export function restaurant(c) {
       </div>
     </section>
 
+    <section class="section menu-teaser">
+      <div class="wrap narrow center">
+        <p class="eyebrow">${e(t.menu.teaser.eyebrow)}</p>
+        <h2>${e(t.menu.teaser.title)}</h2>
+        <p class="lead">${e(t.menu.teaser.text)}</p>
+        <div class="actions center">
+          <a class="btn btn-accent" href="${c.href(PAGES.menu)}">${e(t.menu.teaser.cta)}</a>
+          <a class="btn btn-outline" href="${c.asset(MENU_PDF)}" download>${e(t.menu.pdf)}</a>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-alt">
       <div class="wrap narrow center">
         <p class="eyebrow">${e(r.services.eyebrow)}</p>
@@ -567,6 +584,111 @@ export function restaurant(c) {
     </section>
 ${tableForm(c)}`;
   return layout(c, { title: r.meta.title, description: r.meta.description, og: 'assets/img/og/ristorante.jpg', hero: IMG.restaurant, body, jsonld: baseJsonLd(c), crumbs: [[t.nav.restaurant, PAGES.restaurant]] });
+}
+
+// Pagina menu: dati in src/menu.mjs. Nomi dei piatti in italiano (lang="it" nelle altre lingue).
+export function menu(c) {
+  const t = c.t, m = t.menu, lang = c.lang.code;
+  const itName = (n) => (lang === 'it' ? e(n) : `<span lang="it">${e(n)}</span>`);
+  const desc = (d) => d[lang] ? `<p class="mi-desc">${e(d[lang])}</p>` : '';
+  const item = (it) => `
+          <li class="mi">
+            <div class="mi-head"><h3 class="mi-name">${itName(it.name)}</h3>${it.price != null ? `<span class="mi-price">${price(it.price, lang)}</span>` : ''}</div>${desc(it.d)}${it.note ? `\n            <p class="mi-note">${e(it.note[lang])}</p>` : ''}
+          </li>`;
+  const section = (s, i) => `
+    <section class="menu-section${i % 2 ? '' : ' section-alt'}" id="${s.id}" aria-labelledby="h-${s.id}">
+      <div class="wrap">
+        <div class="menu-head">
+          <h2 id="h-${s.id}">${e(s.title[lang])}</h2>${s.note ? `\n          <p class="menu-note">${e(s.note[lang])}</p>` : ''}
+        </div>${s.set ? `
+        <p class="menu-set"><span>${e(m.setPrice)}</span> <strong>${price(s.set.price, lang)}</strong> <span class="mi-note">${e(s.set.note[lang])}</span></p>` : ''}
+        <ul class="menu-list${s.compact || s.set ? ' menu-list-compact' : ''}">${s.items.map(item).join('')}
+        </ul>
+      </div>
+    </section>`;
+  const drinkGroup = (g) => `
+          <div class="drink-group">
+            <h3>${e(g.title[lang])}</h3>
+            <dl>${g.items.map((d) => `
+              <div><dt>${e(d.name[lang])}${d.d ? `<small>${e(d.d[lang])}</small>` : ''}</dt><dd>${price(d.price, lang)}</dd></div>`).join('')}
+            </dl>${g.note ? `\n            <p class="mi-note">${e(g.note[lang])}</p>` : ''}
+          </div>`;
+  const all = [...MENU_SECTIONS, DRINKS];
+  const body = `
+    <section class="page-title menu-title">
+      <div class="wrap narrow">
+        <p class="eyebrow">${e(m.eyebrow)}</p>
+        <h1>${e(m.title)}</h1>
+        <p class="lead">${e(m.lead)}</p>
+        <div class="actions">
+          <a class="btn btn-accent" href="${c.href(PAGES.restaurant)}#tavolo">${e(t.nav.table)}</a>
+          <a class="btn btn-outline" href="${c.asset(MENU_PDF)}" download>${e(m.pdf)}</a>
+        </div>
+        <p class="muted menu-pdf-note">${e(m.pdfNote)}</p>
+      </div>
+      <nav class="wrap menu-jump" aria-label="${e(m.jump)}">
+        <ul>${all.map((s) => `<li><a href="#${s.id}">${e(s.title[lang])}</a></li>`).join('')}</ul>
+      </nav>
+    </section>
+
+    <section class="section-tight menu-story">
+      <div class="wrap narrow center">
+        <p class="eyebrow">${e(m.storyEyebrow)}</p>
+        ${m.story.map((p) => `<p>${e(p)}</p>`).join('\n        ')}
+        <p class="menu-story-sign">${e(m.storySign)}</p>
+      </div>
+    </section>
+${MENU_SECTIONS.map(section).join('\n')}
+
+    <section class="menu-section${MENU_SECTIONS.length % 2 ? '' : ' section-alt'}" id="${DRINKS.id}" aria-labelledby="h-${DRINKS.id}">
+      <div class="wrap">
+        <div class="menu-head"><h2 id="h-${DRINKS.id}">${e(DRINKS.title[lang])}</h2></div>
+        <div class="drinks">${DRINKS.groups.map(drinkGroup).join('')}
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-final">
+      <div class="wrap narrow center">
+        <p class="menu-allergens">${e(m.allergens)}</p>
+        <h2>${e(m.bookTitle)}</h2>
+        <p class="lead">${e(m.bookText)}</p>
+        <div class="actions center">
+          <a class="btn btn-accent" href="${c.href(PAGES.restaurant)}#tavolo">${e(t.nav.table)}</a>
+          <a class="btn btn-outline" href="${waHref(c)}" target="_blank" rel="noopener">${e(t.restaurant.book.whatsapp)}</a>
+        </div>
+      </div>
+    </section>`;
+  const offer = (n) => ({ '@type': 'Offer', price: n.toFixed(2), priceCurrency: 'EUR' });
+  const jsonld = {
+    '@context': 'https://schema.org',
+    '@type': 'Menu',
+    '@id': SITE_URL + c.lang.path + PAGES.menu + '#menu',
+    name: `${m.title} – La Locanda dei Gemelli`,
+    inLanguage: lang,
+    url: SITE_URL + c.lang.path + PAGES.menu,
+    hasMenuSection: [
+      ...MENU_SECTIONS.map((s) => ({
+        '@type': 'MenuSection',
+        name: s.title[lang],
+        ...(s.set ? { offers: offer(s.set.price) } : {}),
+        hasMenuItem: s.items.map((it) => ({
+          '@type': 'MenuItem', name: it.name,
+          ...(it.d[lang] ? { description: it.d[lang] } : {}),
+          ...(it.price != null ? { offers: offer(it.price) } : {}),
+        })),
+      })),
+      {
+        '@type': 'MenuSection',
+        name: DRINKS.title[lang],
+        hasMenuSection: DRINKS.groups.map((g) => ({
+          '@type': 'MenuSection', name: g.title[lang],
+          hasMenuItem: g.items.map((d) => ({ '@type': 'MenuItem', name: d.name[lang], offers: offer(d.price) })),
+        })),
+      },
+    ],
+  };
+  return layout(c, { title: m.meta.title, description: m.meta.description, og: 'assets/img/og/ristorante.jpg', body, jsonld, crumbs: [[t.nav.restaurant, PAGES.restaurant], [t.nav.menu, PAGES.menu]] });
 }
 
 // Modulo di richiesta tavolo (pagina ristorante), inviato con FormSubmit come quello degli appartamenti.
