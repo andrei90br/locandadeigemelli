@@ -30,11 +30,18 @@ const SOCIAL_ICONS = {
 };
 const socialLinks = () => SOCIAL.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name}" title="${s.name}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">${SOCIAL_ICONS[s.name]}</svg></a>`).join('');
 const PHONE_ICON = '<svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>';
-// Pulsanti "Chiama" per fisso e cellulare. block = a tutta larghezza (colonne laterali).
-function callButtons(c, { block = false, center = false, hero = false } = {}) {
+const MOBILE_ICON = '<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 1H8a3 3 0 0 0-3 3v16a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3zm1 19a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1zm-5-3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/></svg>';
+// Pulsanti Chiama compatti (solo icona) nella barra nera in alto, vicino al pulsante principale.
+function headerCalls(c) {
   const cm = c.t.common;
-  const btn = (n, label, aria) => `<a class="btn ${hero ? 'btn-call-hero' : 'btn-outline'} btn-sm btn-call${block ? ' btn-block' : ''}" href="tel:${n.tel}" aria-label="${e(aria)} ${n.display}">${PHONE_ICON}<span>${e(label)} ${n.display}</span></a>`;
-  return `<div class="actions call-actions${center ? ' center' : ''}${hero ? ' hero-call' : ''}">
+  const btn = (n, icon, label) => `<a class="header-call" href="tel:${n.tel}" aria-label="${e(label)} ${n.display}" title="${e(label)} ${n.display}">${icon}</a>`;
+  return `<div class="header-calls">${btn(PHONE, PHONE_ICON.replace('width="16" height="16"', 'width="18" height="18"'), cm.callLandline)}${btn(MOBILE, MOBILE_ICON, cm.callMobile)}</div>`;
+}
+// Pulsanti "Chiama" per fisso e cellulare. block = a tutta larghezza (colonne laterali).
+function callButtons(c, { block = false, center = false } = {}) {
+  const cm = c.t.common;
+  const btn = (n, label, aria) => `<a class="btn btn-outline btn-sm btn-call${block ? ' btn-block' : ''}" href="tel:${n.tel}" aria-label="${e(aria)} ${n.display}">${PHONE_ICON}<span>${e(label)} ${n.display}</span></a>`;
+  return `<div class="actions call-actions${center ? ' center' : ''}">
             ${btn(PHONE, cm.phone, cm.callLandline)}
             ${btn(MOBILE, cm.mobile, cm.callMobile)}
           </div>`;
@@ -71,6 +78,7 @@ function header(c) {
         <div class="langs" role="group" aria-label="${e(t.nav.languages)}">${langSwitch(c)}</div>
         <a class="btn btn-accent nav-cta" href="${cta[0]}">${e(cta[1])}</a>
       </nav>
+      ${headerCalls(c)}
     </div>
   </header>`;
 }
@@ -346,7 +354,6 @@ export function home(c) {
         <p class="eyebrow">${e(h.hero.eyebrow)}</p>
         <h1>${e(h.hero.title)}</h1>
         <p class="lead">${e(h.hero.lead)}</p>
-        ${callButtons(c, { hero: true })}
       </div>
     </section>
     ${bookingBar(c)}
