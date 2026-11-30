@@ -63,7 +63,7 @@
     "stay": "Stay",
     "dine": "Dine",
     "discover": "Discover",
-    "hours": "Restaurant 12:00–14:30 and 17:30–22:00 · Pizzeria 17:30–22:30 · Closed on Tuesdays",
+    "hours": "Restaurant 12:00–14:30 and 17:30–22:00 · Pizzeria 12:00–14:30 and 17:30–22:30 · Closed on Tuesdays",
     "legal": "Registered office",
     "vat": "Tax code and VAT no.",
     "rea": "REA",
@@ -90,7 +90,7 @@
       },
       {
         "title": "Restaurant & pizzeria",
-        "text": "Restaurant for lunch and dinner, pizzeria in the evening"
+        "text": "Restaurant and pizzeria for lunch and dinner"
       },
       {
         "title": "Locally sourced",
@@ -115,7 +115,7 @@
     "dine": {
       "eyebrow": "Dine",
       "title": "Real Trentino cooking. Pizza by a master.",
-      "text": "Lunch and dinner built on the traditional recipes of Val di Sole and ingredients from our valleys. In the evening, pizza by Barbara, our master pizzaiola. Open to everyone, not just our guests.",
+      "text": "Lunch and dinner built on the traditional recipes of Val di Sole and ingredients from our valleys. At lunch too, pizza by Barbara, our master pizzaiola. Open to everyone, not just our guests.",
       "cta": "Discover the restaurant"
     },
     "exp": {
@@ -239,7 +239,7 @@
       "eyebrow": "The pizzeria",
       "title": "Pizza is a craft. Barbara knows it.",
       "text": "Every pizza comes from the hands of Barbara, our master pizzaiola. Carefully made dough, quality seasonal toppings, considered pairings. You will find the classics you love and combinations created in our own kitchen.",
-      "hours": "Every evening 17:30 – 22:30, except Tuesdays"
+      "hours": "Lunch 12:00 – 14:30 · Dinner 17:30 – 22:30, except Tuesdays"
     },
     "services": {
       "eyebrow": "Beyond dinner",

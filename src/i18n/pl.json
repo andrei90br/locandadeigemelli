@@ -63,7 +63,7 @@
     "stay": "Pobyt",
     "dine": "Jedzenie",
     "discover": "Odkryj",
-    "hours": "Restauracja 12–14:30 i 17:30–22 · Pizzeria 17:30–22:30 · We wtorki nieczynne",
+    "hours": "Restauracja 12–14:30 i 17:30–22 · Pizzeria 12–14:30 i 17:30–22:30 · We wtorki nieczynne",
     "legal": "Siedziba",
     "vat": "NIP (C.F. i P.IVA)",
     "rea": "REA",
@@ -90,7 +90,7 @@
       },
       {
         "title": "Restauracja i pizzeria",
-        "text": "Restauracja w porze obiadu i kolacji, pizzeria wieczorem"
+        "text": "Restauracja i pizzeria w porze obiadu i kolacji"
       },
       {
         "title": "Produkty lokalne",
@@ -115,7 +115,7 @@
     "dine": {
       "eyebrow": "Jedzenie",
       "title": "Prawdziwa kuchnia trydencka. Pizza od mistrzyni.",
-      "text": "W porze obiadu i kolacji dania z tradycji Val di Sole, ze składników z naszych dolin. Wieczorem pizza Barbary, naszej mistrzyni pizzaioli. Otwarte dla wszystkich, nie tylko dla gości.",
+      "text": "W porze obiadu i kolacji dania z tradycji Val di Sole, ze składników z naszych dolin. Także w porze obiadu pizza Barbary, naszej mistrzyni pizzaioli. Otwarte dla wszystkich, nie tylko dla gości.",
       "cta": "Zobacz restaurację"
     },
     "exp": {
@@ -239,7 +239,7 @@
       "eyebrow": "Pizzeria",
       "title": "Pizza to rzemiosło. Barbara to wie.",
       "text": "Każda pizza wychodzi spod rąk Barbary, naszej mistrzyni pizzaioli. Starannie przygotowane ciasto, dobre sezonowe składniki, przemyślane połączenia. Znajdziesz klasyki, które kochasz, i kompozycje stworzone w naszej kuchni.",
-      "hours": "Codziennie wieczorem 17:30 – 22:30, oprócz wtorków"
+      "hours": "Obiad 12:00 – 14:30 · Kolacja 17:30 – 22:30, oprócz wtorków"
     },
     "services": {
       "eyebrow": "Nie tylko kolacja",
