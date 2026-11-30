@@ -31,10 +31,10 @@ const SOCIAL_ICONS = {
 const socialLinks = () => SOCIAL.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name}" title="${s.name}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">${SOCIAL_ICONS[s.name]}</svg></a>`).join('');
 const PHONE_ICON = '<svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>';
 // Pulsanti "Chiama" per fisso e cellulare. block = a tutta larghezza (colonne laterali).
-function callButtons(c, { block = false, center = false } = {}) {
+function callButtons(c, { block = false, center = false, hero = false } = {}) {
   const cm = c.t.common;
-  const btn = (n, label, aria) => `<a class="btn btn-outline btn-sm btn-call${block ? ' btn-block' : ''}" href="tel:${n.tel}" aria-label="${e(aria)} ${n.display}">${PHONE_ICON}<span>${e(label)} ${n.display}</span></a>`;
-  return `<div class="actions call-actions${center ? ' center' : ''}">
+  const btn = (n, label, aria) => `<a class="btn ${hero ? 'btn-call-hero' : 'btn-outline'} btn-sm btn-call${block ? ' btn-block' : ''}" href="tel:${n.tel}" aria-label="${e(aria)} ${n.display}">${PHONE_ICON}<span>${e(label)} ${n.display}</span></a>`;
+  return `<div class="actions call-actions${center ? ' center' : ''}${hero ? ' hero-call' : ''}">
             ${btn(PHONE, cm.phone, cm.callLandline)}
             ${btn(MOBILE, cm.mobile, cm.callMobile)}
           </div>`;
@@ -346,6 +346,7 @@ export function home(c) {
         <p class="eyebrow">${e(h.hero.eyebrow)}</p>
         <h1>${e(h.hero.title)}</h1>
         <p class="lead">${e(h.hero.lead)}</p>
+        ${callButtons(c, { hero: true })}
       </div>
     </section>
     ${bookingBar(c)}
