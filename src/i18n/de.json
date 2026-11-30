@@ -227,8 +227,7 @@
     ],
     "kitchen": {
       "eyebrow": "Das Restaurant",
-      "title": "Tradition, wie man sie heute kocht.",
-      "text": "Trentiner Gerichte, modern interpretiert, und einige internationale Vorschläge für alle, die neue Wege gehen wollen. Frische Zutaten, ehrliche Portionen, klare Aromen. Das Mittagessen zwischen zwei Abfahrten und das Abendessen, an das Sie sich am Ende des Urlaubs erinnern.",
+      "title": "Eine Familiengeschichte.",
       "hours": "Mittag 12:00 – 14:30 · Abend 17:30 – 22:00 Uhr"
     },
     "pizza": {
@@ -535,7 +534,6 @@
     "jump": "Zum Abschnitt",
     "pdf": "Speisekarte als PDF herunterladen",
     "pdfNote": "PDF auf Italienisch und Englisch",
-    "storyEyebrow": "Über uns",
     "story": [
       "Die Locanda dei Gemelli ist aus einer Familiengeschichte entstanden, voller Leidenschaft, Opfer und Liebe zur guten Küche.",
       "Wir sind Zwillingsbrüder: gleich, weil wir zusammen aufgewachsen sind, aber verschieden im Charakter und in der Art, die Dinge zu sehen. Und genau dieser Unterschied macht uns besonders.",

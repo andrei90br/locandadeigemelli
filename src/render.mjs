@@ -526,7 +526,8 @@ export function restaurant(c) {
       <div class="feature-body">
         <p class="eyebrow">${e(r.kitchen.eyebrow)}</p>
         <h2>${e(r.kitchen.title)}</h2>
-        <p>${e(r.kitchen.text)}</p>
+        ${t.menu.story.map((p) => `<p>${e(p)}</p>`).join('\n        ')}
+        <p class="story-sign">${e(t.menu.storySign)}</p>
         <p class="feature-note">${e(r.kitchen.hours)}</p>
       </div>
     </section>
@@ -631,13 +632,6 @@ export function menu(c) {
       </nav>
     </section>
 
-    <section class="section-tight menu-story">
-      <div class="wrap narrow center">
-        <p class="eyebrow">${e(m.storyEyebrow)}</p>
-        ${m.story.map((p) => `<p>${e(p)}</p>`).join('\n        ')}
-        <p class="menu-story-sign">${e(m.storySign)}</p>
-      </div>
-    </section>
 ${MENU_SECTIONS.map(section).join('\n')}
 
     <section class="menu-section${MENU_SECTIONS.length % 2 ? '' : ' section-alt'}" id="${DRINKS.id}" aria-labelledby="h-${DRINKS.id}">
