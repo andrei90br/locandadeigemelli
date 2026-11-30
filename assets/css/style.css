@@ -451,3 +451,11 @@ address + .link-arrow { display: inline-block; margin-top: .6em; }
   .menu-jump ul { flex-wrap: nowrap; overflow-x: auto; padding: 0 16px 8px; scrollbar-width: thin; }
   .menu-jump li { flex: none; }
 }
+
+/* Pulsanti "Chiama" (fisso e cellulare) */
+.call-title { margin: 1.4em 0 0; font-weight: 600; }
+.call-actions { margin: .8em 0 1.2em; }
+.info-card .call-actions { flex-direction: column; gap: 10px; }
+.btn-call { letter-spacing: .08em; }
+.btn-call .icon { flex: none; }
+.footer-phones a { white-space: nowrap; }

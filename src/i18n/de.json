@@ -52,7 +52,12 @@
       "sending": "Wird gesendet…",
       "back": "Zur Startseite",
       "imgError": "Foto nicht verfügbar"
-    }
+    },
+    "phone": "Telefon",
+    "mobile": "Mobil",
+    "callTitle": "Oder rufen Sie uns an",
+    "callLandline": "Festnetz anrufen",
+    "callMobile": "Mobilnummer anrufen"
   },
   "footer": {
     "stay": "Wohnen",
