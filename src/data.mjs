@@ -17,6 +17,11 @@ export const MOBILE = { tel: '+' + WHATSAPP.number, display: WHATSAPP.display };
 // Scheda Google Business Profile "La Locanda dei Gemelli" (CID dalla scheda creata il 2026-11-26).
 export const GOOGLE_PLACE_URL = 'https://maps.google.com/?cid=524019156597058033';
 export const MAPS_URL = GOOGLE_PLACE_URL;
+// Profili social (da Andrei, 2026-11-30; URL puliti dai parametri di tracciamento).
+export const SOCIAL = [
+  { name: 'Facebook', url: 'https://www.facebook.com/people/La-Locanda-Dei-Gemelli/pfbid0P2SJvTKxgaPohjo9fnf8etfcXcdgTrQbkbUKcnbrq4kftDn2DyJ95HkeeyTLFfEwl/' },
+  { name: 'Instagram', url: 'https://www.instagram.com/lalocandadeigemelli/' },
+];
 // Mappa incorporata (caricata solo al clic, per non installare cookie Google senza consenso).
 export const MAP_EMBED_URL = 'https://maps.google.com/maps?q=La+Locanda+dei+Gemelli%2C+Via+Campiglio+59%2C+38025+Dimaro+TN&z=15&output=embed';
 export const DIRECTIONS_URL = 'https://www.google.com/maps/dir/?api=1&destination=La+Locanda+dei+Gemelli%2C+Via+Campiglio+59%2C+38025+Dimaro+TN';
