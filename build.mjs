@@ -3,13 +3,14 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { SITE_URL, LANGS, APARTMENTS, PAGES } from './src/data.mjs';
-import { context, home, apartments, apartment, restaurant, valdisole, request, privacy, notFound } from './src/render.mjs';
+import { context, home, apartments, apartment, restaurant, menu, valdisole, request, privacy, notFound } from './src/render.mjs';
 
 const pages = [
   [PAGES.home, home],
   [PAGES.apartments, apartments],
   ...APARTMENTS.map((a) => [`${PAGES.apartments}${a.slug}/`, (c) => apartment(c, a)]),
   [PAGES.restaurant, restaurant],
+  [PAGES.menu, menu],
   [PAGES.valdisole, valdisole],
   [PAGES.request, request],
   [PAGES.privacy, privacy],

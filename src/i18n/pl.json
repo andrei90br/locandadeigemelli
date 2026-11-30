@@ -11,7 +11,8 @@
     "open": "Otwórz menu",
     "request": "Zapytaj o dostępność",
     "close": "Zamknij menu",
-    "table": "Zarezerwuj stolik"
+    "table": "Zarezerwuj stolik",
+    "menu": "Menu"
   },
   "booking": {
     "label": "Zapytaj o dostępność apartamentów",
@@ -522,5 +523,35 @@
         ]
       }
     ]
+  },
+  "menu": {
+    "meta": {
+      "title": "Menu restauracji i pizzerii | Locanda dei Gemelli, Dimaro",
+      "description": "Menu Locanda dei Gemelli w Dimaro Folgarida: dania z Trentino, burgery, menu Tortei, pizze klasyczne i specjalne oraz napoje, z cenami."
+    },
+    "eyebrow": "Restauracja i pizzeria",
+    "title": "Menu",
+    "lead": "Przystawki, pierwsze dania i dania główne kuchni z Trentino, burgery, menu dla dzieci, menu Tortei, pizze klasyczne i specjalne oraz napoje. Wszystkie ceny w euro.",
+    "jump": "Przejdź do sekcji",
+    "pdf": "Pobierz menu w PDF",
+    "pdfNote": "PDF po włosku i angielsku",
+    "storyEyebrow": "O nas",
+    "story": [
+      "La Locanda dei Gemelli narodziła się z rodzinnej historii pełnej pasji, wyrzeczeń i miłości do dobrej kuchni.",
+      "Jesteśmy braćmi bliźniakami: podobnymi, bo dorastaliśmy razem, ale różnymi charakterem i spojrzeniem na świat. I właśnie ta różnica czyni nas wyjątkowymi.",
+      "Postanowiliśmy stworzyć małą rodzinną restaurację, w której każdy gość może poczuć się jak w domu, wśród uśmiechów, prostoty i potraw przygotowanych z sercem.",
+      "A do tego nasza mama, serce naszej kuchni: to z jej rąk, jej pasji i jej miłości powstają dania, które podajemy na stół. Bo jak wiadomo, kuchnia mamy zawsze ma w sobie coś wyjątkowego!"
+    ],
+    "storySign": "Witamy w naszej rodzinie!",
+    "setPrice": "Cena menu",
+    "allergens": "Alergie lub nietolerancje? Zapytaj naszą obsługę, jakie alergeny zawiera każde danie.",
+    "bookTitle": "Zarezerwuj stolik",
+    "bookText": "Napisz do nas na WhatsAppie lub wypełnij formularz, a potwierdzimy stolik najszybciej, jak to możliwe. We wtorki jesteśmy zamknięci.",
+    "teaser": {
+      "eyebrow": "Menu",
+      "title": "Co podajemy",
+      "text": "Przystawki, pierwsze dania i dania główne z tradycji Trentino, domowe burgery, menu dla dzieci, menu Tortei i ponad trzydzieści pizz: klasycznych, nadziewanych i specjalnych. Wszystko z cenami.",
+      "cta": "Zobacz menu"
+    }
   }
 }

@@ -4,6 +4,8 @@
 import { readdirSync } from 'node:fs';
 
 export const SITE_URL = 'https://locandadeigemelli.com/';
+// Menu in PDF (copia del file di Andrei senza i metadati di Canva).
+export const MENU_PDF = 'assets/menu/menu-locanda-dei-gemelli.pdf';
 export const REQUEST_EMAIL = 'lalocandadeigemelli@gmail.com';
 // Indirizzo dei moduli: codice casuale di FormSubmit al posto dell'email (non si legge l'indirizzo Gmail nel codice della pagina).
 export const FORM_ACTION = 'https://formsubmit.co/13802eca47949a67250f250a5d93c320';
@@ -80,6 +82,7 @@ export const PAGES = {
   home: '',
   apartments: 'appartamenti/',
   restaurant: 'ristorante/',
+  menu: 'ristorante/menu/',
   valdisole: 'val-di-sole/',
   request: 'richiesta/',
   privacy: 'privacy/',

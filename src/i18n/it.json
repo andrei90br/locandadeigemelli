@@ -11,7 +11,8 @@
     "open": "Apri il menu",
     "request": "Richiedi disponibilità",
     "close": "Chiudi il menu",
-    "table": "Prenota un tavolo"
+    "table": "Prenota un tavolo",
+    "menu": "Menu"
   },
   "booking": {
     "label": "Richiedi la disponibilità degli appartamenti",
@@ -522,5 +523,35 @@
         ]
       }
     ]
+  },
+  "menu": {
+    "meta": {
+      "title": "Menu del ristorante pizzeria | Locanda dei Gemelli, Dimaro",
+      "description": "Il menu della Locanda dei Gemelli a Dimaro Folgarida: piatti trentini, burger, menu Tortei, pizze classiche e speciali e bevande, con i prezzi."
+    },
+    "eyebrow": "Ristorante e Pizzeria",
+    "title": "Il menu",
+    "lead": "Antipasti, primi e secondi della cucina trentina, burger, menu bimbi, menu Tortei, pizze classiche e speciali e bevande. Tutti i prezzi sono in euro.",
+    "jump": "Vai alla sezione",
+    "pdf": "Scarica il menu in PDF",
+    "pdfNote": "PDF in italiano e inglese",
+    "storyEyebrow": "Chi siamo",
+    "story": [
+      "La Locanda dei Gemelli nasce da una storia di famiglia, fatta di passione, sacrifici e amore per la buona cucina.",
+      "Siamo due fratelli gemelli, uguali nell’essere cresciuti insieme, ma diversi nel carattere e nel modo di vedere le cose. Ed è proprio questa diversità a renderci speciali.",
+      "Abbiamo scelto di creare un piccolo ristorante a gestione familiare, dove ogni ospite possa sentirsi accolto come a casa, tra sorrisi, genuinità e piatti preparati con il cuore.",
+      "E poi c’è lei, la nostra mamma, il cuore della nostra cucina: è dalle sue mani, dalla sua passione e dal suo amore che nascono i piatti che portiamo in tavola. Perché, si sa, la cucina di mamma ha sempre qualcosa di speciale!"
+    ],
+    "storySign": "Benvenuti nella nostra famiglia!",
+    "setPrice": "Prezzo del menu",
+    "allergens": "Allergie o intolleranze? Chiedi al nostro personale quali allergeni contiene ogni piatto.",
+    "bookTitle": "Prenota il tuo tavolo",
+    "bookText": "Scrivici su WhatsApp o compila il modulo di richiesta: ti confermiamo il tavolo il prima possibile. Il martedì siamo chiusi.",
+    "teaser": {
+      "eyebrow": "Il menu",
+      "title": "Cosa trovi in tavola",
+      "text": "Antipasti, primi e secondi della tradizione trentina, burger della casa, menu bimbi, il menu Tortei e oltre trenta pizze tra classiche, ripieni e speciali. Con tutti i prezzi.",
+      "cta": "Guarda il menu"
+    }
   }
 }

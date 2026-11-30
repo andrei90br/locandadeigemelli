@@ -11,7 +11,8 @@
     "open": "Menü öffnen",
     "request": "Verfügbarkeit anfragen",
     "close": "Menü schließen",
-    "table": "Tisch reservieren"
+    "table": "Tisch reservieren",
+    "menu": "Speisekarte"
   },
   "booking": {
     "label": "Verfügbarkeit der Ferienwohnungen anfragen",
@@ -522,5 +523,35 @@
         ]
       }
     ]
+  },
+  "menu": {
+    "meta": {
+      "title": "Speisekarte Restaurant & Pizzeria | Locanda dei Gemelli, Dimaro",
+      "description": "Die Speisekarte der Locanda dei Gemelli in Dimaro Folgarida: Trentiner Gerichte, Burger, Tortei-Menü, klassische und Spezialpizzen, Getränke, mit Preisen."
+    },
+    "eyebrow": "Restaurant & Pizzeria",
+    "title": "Die Speisekarte",
+    "lead": "Vorspeisen, erste Gänge und Hauptgerichte der Trentiner Küche, Burger, Kindermenü, Tortei-Menü, klassische und Spezialpizzen sowie Getränke. Alle Preise in Euro.",
+    "jump": "Zum Abschnitt",
+    "pdf": "Speisekarte als PDF herunterladen",
+    "pdfNote": "PDF auf Italienisch und Englisch",
+    "storyEyebrow": "Über uns",
+    "story": [
+      "Die Locanda dei Gemelli ist aus einer Familiengeschichte entstanden, voller Leidenschaft, Opfer und Liebe zur guten Küche.",
+      "Wir sind Zwillingsbrüder: gleich, weil wir zusammen aufgewachsen sind, aber verschieden im Charakter und in der Art, die Dinge zu sehen. Und genau dieser Unterschied macht uns besonders.",
+      "Wir haben ein kleines Familienrestaurant geschaffen, in dem sich jeder Gast wie zu Hause fühlen kann: mit einem Lächeln, ehrlicher Küche und Gerichten, die mit Herz zubereitet werden.",
+      "Und dann ist da unsere Mama, das Herz unserer Küche: Aus ihren Händen, ihrer Leidenschaft und ihrer Liebe entstehen die Gerichte, die wir auf den Tisch bringen. Denn Mamas Küche hat bekanntlich immer etwas Besonderes!"
+    ],
+    "storySign": "Willkommen in unserer Familie!",
+    "setPrice": "Menüpreis",
+    "allergens": "Allergien oder Unverträglichkeiten? Fragen Sie unser Personal, welche Allergene die einzelnen Gerichte enthalten.",
+    "bookTitle": "Reservieren Sie Ihren Tisch",
+    "bookText": "Schreiben Sie uns auf WhatsApp oder füllen Sie das Anfrageformular aus. Wir bestätigen Ihren Tisch so bald wie möglich. Dienstags ist Ruhetag.",
+    "teaser": {
+      "eyebrow": "Die Speisekarte",
+      "title": "Was auf den Tisch kommt",
+      "text": "Vorspeisen, erste Gänge und Hauptgerichte der Trentiner Tradition, hausgemachte Burger, Kindermenü, das Tortei-Menü und über dreißig Pizzen: klassisch, gefüllt und speziell. Alles mit Preisen.",
+      "cta": "Zur Speisekarte"
+    }
   }
 }

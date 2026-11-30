@@ -409,3 +409,46 @@ address + .link-arrow { display: inline-block; margin-top: .6em; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .apt-card:hover .apt-media img, .gallery-item:hover img { transform: none; }
 }
+
+/* Menu del ristorante (/ristorante/menu/) */
+.menu-pdf-note { font-size: .85rem; margin: -.6em 0 0; }
+.menu-jump { margin-top: 40px; }
+.menu-jump ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.menu-jump a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); font-size: .9rem; text-decoration: none; transition: border-color .2s, color .2s; }
+.menu-jump a:hover { border-color: var(--accent); color: var(--accent-dark); }
+.menu-story p { color: var(--muted); }
+.menu-story-sign { font: 600 1.6rem/1.2 var(--serif); color: var(--ink) !important; margin-top: 1.2em; }
+.menu-section { padding: 80px 0; scroll-margin-top: 80px; }
+.menu-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 32px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.menu-head h2 { margin: 0; }
+.menu-note { margin: 0; font-size: .9rem; font-weight: 600; color: var(--accent-dark); }
+.menu-set { margin: -8px 0 28px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.menu-set strong { font: 600 1.6rem var(--serif); font-variant-numeric: lining-nums; }
+.menu-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 64px; }
+.menu-list-compact { gap: 16px 64px; }
+.mi-head { display: flex; align-items: baseline; gap: 12px; }
+.mi-head::after { content: ""; order: 1; flex: 1; min-width: 24px; border-bottom: 2px dotted var(--line); transform: translateY(-.3em); }
+.mi-name { margin: 0; font-size: 1.35rem; line-height: 1.2; }
+.mi-price { order: 2; white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; }
+.mi-desc { margin: .3em 0 0; color: var(--muted); font-size: .95rem; line-height: 1.55; }
+.mi-note { margin: .3em 0 0; font-size: .85rem; font-style: italic; color: var(--muted); }
+.drinks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 56px; align-items: start; }
+.drink-group h3 { font-size: 1.35rem; margin-bottom: .4em; }
+.drink-group dl { margin: 0; }
+.drink-group dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+.drink-group dt small { display: block; color: var(--muted); font-size: .82rem; line-height: 1.4; }
+.drink-group dd { margin: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.menu-allergens { font-size: .95rem; color: var(--muted); margin-bottom: 2em !important; }
+@media (max-width: 900px) {
+  .menu-list, .menu-list-compact { grid-template-columns: minmax(0, 1fr); }
+  .drinks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .menu-section { padding: 56px 0; }
+  .drinks { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .menu-jump { width: 100%; }
+  .menu-jump ul { flex-wrap: nowrap; overflow-x: auto; padding: 0 16px 8px; scrollbar-width: thin; }
+  .menu-jump li { flex: none; }
+}
