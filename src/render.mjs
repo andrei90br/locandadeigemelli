@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { MENU_SECTIONS, DRINKS, price } from './menu.mjs';
-import { LEGAL, MENU_PDF, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, PHONE, MOBILE, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES } from './data.mjs';
+import { LEGAL, MENU_PDF, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, PHONE, MOBILE, SOCIAL, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES } from './data.mjs';
 
 export const e = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -24,6 +24,11 @@ export function context(lang, t, pagePath) {
 
 const aptHref = (c, a) => c.href(`${PAGES.apartments}${a.slug}/`);
 const requestHref = (c, a) => c.href(PAGES.request) + (a ? `?apt=${encodeURIComponent(a.name)}` : '');
+const SOCIAL_ICONS = {
+  Facebook: '<path fill="currentColor" d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.7V13h2.7v8z"/>',
+  Instagram: '<path fill="currentColor" d="M12 3c-2.4 0-2.7 0-3.7.1-1 0-1.6.2-2.2.4a4.5 4.5 0 0 0-2.6 2.6c-.2.6-.4 1.3-.4 2.2C3 9.3 3 9.6 3 12s0 2.7.1 3.7c0 1 .2 1.6.4 2.2a4.5 4.5 0 0 0 2.6 2.6c.6.2 1.3.4 2.2.4 1 .1 1.3.1 3.7.1s2.7 0 3.7-.1c1 0 1.6-.2 2.2-.4a4.5 4.5 0 0 0 2.6-2.6c.2-.6.4-1.3.4-2.2.1-1 .1-1.3.1-3.7s0-2.7-.1-3.7c0-1-.2-1.6-.4-2.2a4.5 4.5 0 0 0-2.6-2.6c-.6-.2-1.3-.4-2.2-.4C14.7 3 14.4 3 12 3zm0 1.6c2.4 0 2.7 0 3.6.1.9 0 1.4.2 1.7.3.4.2.7.4 1 .7.3.3.5.6.7 1 .1.3.3.8.3 1.7.1.9.1 1.2.1 3.6s0 2.7-.1 3.6c0 .9-.2 1.4-.3 1.7-.2.4-.4.7-.7 1-.3.3-.6.5-1 .7-.3.1-.8.3-1.7.3-.9.1-1.2.1-3.6.1s-2.7 0-3.6-.1c-.9 0-1.4-.2-1.7-.3-.4-.2-.7-.4-1-.7-.3-.3-.5-.6-.7-1-.1-.3-.3-.8-.3-1.7-.1-.9-.1-1.2-.1-3.6s0-2.7.1-3.6c0-.9.2-1.4.3-1.7.2-.4.4-.7.7-1 .3-.3.6-.5 1-.7.3-.1.8-.3 1.7-.3.9-.1 1.2-.1 3.6-.1zm0 2.8a4.6 4.6 0 1 0 0 9.2 4.6 4.6 0 0 0 0-9.2zm0 7.6a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm5.9-7.8a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0z"/>',
+};
+const socialLinks = () => SOCIAL.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name}" title="${s.name}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">${SOCIAL_ICONS[s.name]}</svg></a>`).join('');
 const PHONE_ICON = '<svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>';
 // Pulsanti "Chiama" per fisso e cellulare. block = a tutta larghezza (colonne laterali).
 function callButtons(c, { block = false, center = false } = {}) {
@@ -115,6 +120,8 @@ function footer(c) {
       <div>
         <p class="footer-title">${e(t.nav.languages)}</p>
         <div class="langs" role="group" aria-label="${e(t.nav.languages)}">${langSwitch(c)}</div>
+        <p class="footer-title footer-title-gap">${e(t.footer.follow)}</p>
+        <div class="social">${socialLinks()}</div>
       </div>
     </div>
     <div class="wrap footer-bottom">
@@ -322,7 +329,7 @@ function baseJsonLd(c) {
     checkinTime: '14:00',
     checkoutTime: '11:00',
     hasMap: GOOGLE_PLACE_URL,
-    sameAs: [GOOGLE_PLACE_URL],
+    sameAs: [GOOGLE_PLACE_URL, ...SOCIAL.map((s) => s.url)],
     address: { '@type': 'PostalAddress', streetAddress: 'Via Campiglio 59', postalCode: '38025', addressLocality: 'Dimaro Folgarida', addressRegion: 'TN', addressCountry: 'IT' },
     openingHoursSpecification: openingHours(),
   };
