@@ -227,8 +227,7 @@
     ],
     "kitchen": {
       "eyebrow": "Il ristorante",
-      "title": "La tradizione, fatta oggi.",
-      "text": "Piatti della cucina trentina riletti con mano moderna, e qualche proposta internazionale per chi vuole uscire dal sentiero. Ingredienti freschi, porzioni oneste, sapori netti. È il pranzo che ti serve tra una pista e l'altra e la cena che ricordi a fine vacanza.",
+      "title": "Una storia di famiglia.",
       "hours": "Pranzo 12:00 – 14:30 · Cena 17:30 – 22:00"
     },
     "pizza": {
@@ -535,7 +534,6 @@
     "jump": "Vai alla sezione",
     "pdf": "Scarica il menu in PDF",
     "pdfNote": "PDF in italiano e inglese",
-    "storyEyebrow": "Chi siamo",
     "story": [
       "La Locanda dei Gemelli nasce da una storia di famiglia, fatta di passione, sacrifici e amore per la buona cucina.",
       "Siamo due fratelli gemelli, uguali nell’essere cresciuti insieme, ma diversi nel carattere e nel modo di vedere le cose. Ed è proprio questa diversità a renderci speciali.",

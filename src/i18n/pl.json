@@ -227,8 +227,7 @@
     ],
     "kitchen": {
       "eyebrow": "Restauracja",
-      "title": "Tradycja w dzisiejszym wydaniu.",
-      "text": "Dania kuchni trydenckiej w nowoczesnej odsłonie i kilka propozycji międzynarodowych dla tych, którzy chcą zboczyć ze szlaku. Świeże składniki, uczciwe porcje, wyraziste smaki. Obiad, którego potrzebujesz między zjazdami, i kolacja, którą zapamiętasz na koniec wakacji.",
+      "title": "Rodzinna historia.",
       "hours": "Obiad 12:00 – 14:30 · Kolacja 17:30 – 22:00"
     },
     "pizza": {
@@ -535,7 +534,6 @@
     "jump": "Przejdź do sekcji",
     "pdf": "Pobierz menu w PDF",
     "pdfNote": "PDF po włosku i angielsku",
-    "storyEyebrow": "O nas",
     "story": [
       "La Locanda dei Gemelli narodziła się z rodzinnej historii pełnej pasji, wyrzeczeń i miłości do dobrej kuchni.",
       "Jesteśmy braćmi bliźniakami: podobnymi, bo dorastaliśmy razem, ale różnymi charakterem i spojrzeniem na świat. I właśnie ta różnica czyni nas wyjątkowymi.",

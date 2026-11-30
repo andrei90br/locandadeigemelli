@@ -227,8 +227,7 @@
     ],
     "kitchen": {
       "eyebrow": "The restaurant",
-      "title": "Tradition, done today.",
-      "text": "Trentino dishes reinterpreted with a modern touch, plus a few international options for those who want to leave the beaten path. Fresh ingredients, honest portions, clear flavours. The lunch you need between runs and the dinner you remember at the end of your holiday.",
+      "title": "A family story.",
       "hours": "Lunch 12:00 – 14:30 · Dinner 17:30 – 22:00"
     },
     "pizza": {
@@ -535,7 +534,6 @@
     "jump": "Jump to section",
     "pdf": "Download the menu (PDF)",
     "pdfNote": "PDF in Italian and English",
-    "storyEyebrow": "About us",
     "story": [
       "La Locanda dei Gemelli was born from a family story of passion, sacrifice and love for good food.",
       "We are twin brothers: alike because we grew up together, but different in character and in the way we see things. And it is exactly this difference that makes us special.",
