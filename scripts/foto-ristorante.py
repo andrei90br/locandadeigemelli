@@ -24,6 +24,7 @@ SCELTE = {
   'pizza': 'export def/locanda_96.jpg',
   'pizza-alto': 'export def/locanda_94.jpg',
   'pizza-tavola': 'export def/locanda_97.jpg',
+  'piatto-risotto-alto': 'export def/locanda_72.jpg',
 }
 src, out = sys.argv[1], 'assets/img/ristorante'
 os.makedirs(out, exist_ok=True)
