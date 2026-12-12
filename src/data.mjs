@@ -1,6 +1,7 @@
 // Dati del sito. Le foto degli appartamenti sono in assets/img/appartamenti/<slug>/
 // (file <stanza>-NN.webp a 2000px + <stanza>-NN-sm.webp a 900px, creati da scripts/foto.py).
-// Le altre foto sono ancora provvisorie e vengono da locandaelisa.it.
+// Foto di ristorante e locale in assets/img/ristorante/ (scripts/foto-ristorante.py, foto di Andrei 2026-12).
+// Resta da locandaelisa.it solo la foto del giardino (non ancora fotografato).
 import { readdirSync } from 'node:fs';
 
 export const SITE_URL = 'https://locandadeigemelli.com/';
@@ -47,10 +48,12 @@ const SRC = 'https://locandaelisa.it/wp-content/uploads/';
 const up = (list, dir) => list.map((f) => SRC + dir + f);
 
 export const IMG = {
-  hero: SRC + '2024/01/161-Locanda-Elisa-Dic-2023-jpg.webp',
-  restaurant: SRC + '2022/06/bistrot.png',
-  // Asporto: la foto di locandaelisa.it aveva il sacchetto con il vecchio logo; ora la zona pranzo di Morgana.
-  takeaway: 'assets/img/appartamenti/morgana/cucina-01-sm.webp',
+  hero: 'assets/img/ristorante/locale-bar.webp',
+  restaurant: 'assets/img/ristorante/piatto-strangolapreti.webp',
+  dine: 'assets/img/ristorante/piatto-tagliata.webp',
+  kitchen: 'assets/img/ristorante/cucina-mamma.webp',
+  pizza: 'assets/img/ristorante/pizza.webp',
+  takeaway: 'assets/img/ristorante/piatto-hamburger-sm.webp',
   garden: SRC + '2022/07/servizio-giardino-eventi.jpg',
   products: 'assets/img/prodotti-genuini-senza-logo.jpg',
   stay: 'assets/img/appartamenti/golden/cucina-02.webp',
@@ -60,6 +63,11 @@ export const IMG = {
   winterSlope: 'assets/img/val-di-sole/inverno-pista-seggiovia.webp',
   winterHero: 'assets/img/val-di-sole/inverno-brenta-malghet-aut.webp',
 };
+
+// Galleria della pagina ristorante (la prima è grande). Didascalie in i18n restaurant.photos.alt.
+export const RESTAURANT_GALLERY = ['pizza-tavola', 'piatto-risotto', 'piatto-salmone', 'locale-sala', 'piatto-strangolapreti-alto',
+  'piatto-tagliata-alto', 'locale-bancone', 'pizza-alto', 'piatto-hamburger-alto', 'locale-angolo', 'cucina-forno-pizza', 'locale-tappi', 'locale-sala-quadro']
+  .map((n) => ({ key: n, src: `assets/img/ristorante/${n}.webp`, thumb: `assets/img/ristorante/${n}-sm.webp` }));
 
 // Ordine delle foto in galleria: per tipo di stanza, poi per numero.
 const ROOM_ORDER = ['salotto', 'soggiorno', 'cucina', 'stanza-1', 'stanza-2', 'stanza-3', 'bagno', 'entrata', 'corridoio'];

@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { MENU_SECTIONS, DRINKS, price } from './menu.mjs';
-import { LEGAL, MENU_PDF, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, PHONE, MOBILE, SOCIAL, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES } from './data.mjs';
+import { LEGAL, MENU_PDF, SITE_URL, REQUEST_EMAIL, FORM_ACTION, WHATSAPP, PHONE, MOBILE, SOCIAL, MAPS_URL, DIRECTIONS_URL, GOOGLE_PLACE_URL, MAP_EMBED_URL, LANGS, IMG, APARTMENTS, PAGES, RESTAURANT_GALLERY } from './data.mjs';
 
 export const e = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -240,10 +240,10 @@ function aptCard(c, a) {
         </article>`;
 }
 
-function feature(c, f, href, image, reverse = false) {
+function feature(c, f, href, image, reverse = false, alt = '') {
   return `
     <section class="feature${reverse ? ' feature-reverse' : ''}">
-      <div class="feature-media"><img src="${c.asset(image)}" alt="" loading="lazy"></div>
+      <div class="feature-media"><img src="${c.asset(image)}" alt="${e(alt)}" loading="lazy" decoding="async"></div>
       <div class="feature-body">
         <p class="eyebrow">${e(f.eyebrow)}</p>
         <h2>${e(f.title)}</h2>
@@ -372,7 +372,7 @@ export function home(c) {
       </div>
     </section>
 ${feature(c, h.stay, c.href(PAGES.apartments), IMG.stay)}
-${feature(c, h.dine, c.href(PAGES.restaurant), IMG.restaurant, true)}
+${feature(c, h.dine, c.href(PAGES.restaurant), IMG.dine, true, t.restaurant.photos.alt['piatto-tagliata'])}
 
     <section class="section">
       <div class="wrap section-head">
@@ -550,7 +550,7 @@ export function restaurant(c) {
     </section>
 
     <section class="feature">
-      <div class="feature-media"><img src="${c.asset(IMG.restaurant)}" alt="" loading="lazy"></div>
+      <div class="feature-media"><img src="${c.asset(IMG.kitchen)}" alt="${e(r.photos.alt['cucina-mamma'])}" loading="lazy" decoding="async"></div>
       <div class="feature-body">
         <p class="eyebrow">${e(r.kitchen.eyebrow)}</p>
         <h2>${e(r.kitchen.title)}</h2>
@@ -561,12 +561,25 @@ export function restaurant(c) {
     </section>
 
     <section class="feature feature-reverse">
-      <div class="feature-media feature-illustration"><img src="${c.asset(IMG.illustration)}" alt="" loading="lazy"></div>
+      <div class="feature-media"><img src="${c.asset(IMG.pizza)}" alt="${e(r.photos.alt.pizza)}" loading="lazy" decoding="async"></div>
       <div class="feature-body">
         <p class="eyebrow">${e(r.pizza.eyebrow)}</p>
         <h2>${e(r.pizza.title)}</h2>
         <p>${e(r.pizza.text)}</p>
         <p class="feature-note">${e(r.pizza.hours)}</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap section-head">
+        <div>
+          <p class="eyebrow">${e(r.photos.eyebrow)}</p>
+          <h2>${e(r.photos.title)}</h2>
+          <p>${e(r.photos.lead)}</p>
+        </div>
+      </div>
+      <div class="wrap gallery" data-gallery>
+        ${RESTAURANT_GALLERY.map((ph) => `<a href="${c.asset(ph.src)}" class="gallery-item" data-lightbox><img src="${c.asset(ph.thumb)}" alt="${e(r.photos.alt[ph.key])}" loading="lazy" decoding="async"></a>`).join('\n        ')}
       </div>
     </section>
 
@@ -613,7 +626,13 @@ export function restaurant(c) {
         </div>${hoursBox(c)}
       </div>${mapEmbed(c)}
     </section>
-${tableForm(c)}`;
+${tableForm(c)}
+    <dialog class="lightbox" aria-label="${e(r.photos.title)}" data-img-error="${e(t.common.form.imgError)}" data-lightbox-dialog>
+      <figure><img alt=""><figcaption data-caption></figcaption></figure>
+      <button type="button" class="lb-close" aria-label="${e(t.apartment.lbClose)}" data-close>×</button>
+      <button type="button" class="lb-nav lb-prev" aria-label="${e(t.apartment.lbPrev)}" data-prev>‹</button>
+      <button type="button" class="lb-nav lb-next" aria-label="${e(t.apartment.lbNext)}" data-next>›</button>
+    </dialog>`;
   return layout(c, { title: r.meta.title, description: r.meta.description, og: 'assets/img/og/ristorante.jpg', hero: IMG.restaurant, body, jsonld: baseJsonLd(c), crumbs: [[t.nav.restaurant, PAGES.restaurant]] });
 }
 

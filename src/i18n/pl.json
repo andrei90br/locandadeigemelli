@@ -287,6 +287,32 @@
       "submit": "Wyślij zapytanie",
       "sent": "Dziękujemy! Otrzymaliśmy Twoje zapytanie. Odpowiemy najszybciej, jak to możliwe.",
       "orWhatsapp": "Wolisz WhatsApp?"
+    },
+    "photos": {
+      "eyebrow": "Galeria",
+      "title": "Z kuchni prosto na stół.",
+      "lead": "Dania i wnętrza takie, jakie są naprawdę: to, co widzisz na zdjęciach, trafia na Twój stół.",
+      "alt": {
+        "locale-bar": "Bar i sala pod sklepionym sufitem",
+        "locale-sala": "Sala restauracji ze sklepionym sufitem",
+        "locale-sala-quadro": "Nakryte stoliki w małej sali",
+        "locale-angolo": "Kącik z drewnianą ławą i zegarem w kształcie samolotu",
+        "locale-bancone": "Bar",
+        "locale-tappi": "Ściana z korków od wina obok stolików",
+        "cucina-mamma": "Mama w kuchni przygotowuje risotto",
+        "cucina-forno-pizza": "Pizza prosto z pieca",
+        "piatto-strangolapreti": "Strangolapreti z masłem z górskich hal",
+        "piatto-risotto": "Risotto z winem Teroldego, borówkami i chrupiącym boczkiem",
+        "piatto-salmone": "Carpaccio z wędzonego łososia z musem z ricotty cytrynowej",
+        "piatto-tagliata": "Tagliata wołowa z ziemniakami i kieliszkiem czerwonego wina",
+        "piatto-hamburger": "Burger z wołowiny Angus z frytkami",
+        "pizza": "Pizza La delicata z bresaolą i ricottą cytrynową",
+        "pizza-tavola": "Pizza La delicata podana do stolika",
+        "piatto-strangolapreti-alto": "Strangolapreti z masłem z górskich hal",
+        "piatto-tagliata-alto": "Tagliata wołowa z ziemniakami i kieliszkiem czerwonego wina",
+        "piatto-hamburger-alto": "Burger z wołowiny Angus z frytkami",
+        "pizza-alto": "Pizza La delicata z bresaolą i ricottą cytrynową"
+      }
     }
   },
   "valdisole": {
@@ -517,7 +543,7 @@
         "p": [
           "Ta strona nie używa własnych plików cookie, cookies profilujących ani narzędzi statystycznych.",
           "Mapa Google Maps ładuje się dopiero po kliknięciu \"Pokaż mapę\": od tego momentu Google może zapisywać własne cookies. Linki do Google Maps otwierają stronę Google, a link WhatsApp otwiera WhatsApp (Meta), każdy z własną polityką prywatności.",
-          "Niektóre zdjęcia na stronie głównej i stronie restauracji są obecnie ładowane ze strony locandaelisa.it: otwierając te strony, Twoja przeglądarka przekazuje tej stronie Twój adres IP. Zastąpimy je zdjęciami z naszego serwera."
+          "Zdjęcie ogrodu na stronie restauracji jest obecnie ładowane ze strony locandaelisa.it: otwierając tę stronę, Twoja przeglądarka przekazuje tej stronie Twój adres IP. Zastąpimy je zdjęciem z naszego serwera."
         ]
       },
       {
