@@ -55,7 +55,7 @@ export const IMG = {
   pizza: 'assets/img/ristorante/pizza.webp',
   takeaway: 'assets/img/ristorante/piatto-hamburger-sm.webp',
   garden: SRC + '2022/07/servizio-giardino-eventi.jpg',
-  products: 'assets/img/prodotti-genuini-senza-logo.jpg',
+  products: 'assets/img/ristorante/piatto-risotto-alto-sm.webp',
   stay: 'assets/img/appartamenti/golden/cucina-02.webp',
   illustration: 'assets/img/prodotti-genuini.jpg',
   // Foto invernali: Giorgio Galeotti, Wikimedia Commons, CC BY 4.0 (credito in pagina Val di Sole)
