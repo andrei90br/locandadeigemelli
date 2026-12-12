@@ -287,6 +287,32 @@
       "submit": "Send request",
       "sent": "Thank you! We have received your request. We will reply as soon as possible.",
       "orWhatsapp": "Prefer WhatsApp?"
+    },
+    "photos": {
+      "eyebrow": "Gallery",
+      "title": "From the kitchen to your table.",
+      "lead": "Our dishes and dining room as they really are: what you see here is what reaches your table.",
+      "alt": {
+        "locale-bar": "The bar and dining room under the vaulted ceiling",
+        "locale-sala": "The vaulted restaurant dining room",
+        "locale-sala-quadro": "Tables set in the small dining room",
+        "locale-angolo": "Corner with a wooden bench and an aeroplane clock",
+        "locale-bancone": "The bar counter",
+        "locale-tappi": "A wall of wine corks next to the tables",
+        "cucina-mamma": "Mum in the kitchen making risotto",
+        "cucina-forno-pizza": "Pizza just out of the oven",
+        "piatto-strangolapreti": "Strangolapreti with mountain butter",
+        "piatto-risotto": "Teroldego risotto with blueberries and crispy pancetta",
+        "piatto-salmone": "Smoked salmon carpaccio with lemon ricotta mousse",
+        "piatto-tagliata": "Sliced beef with potatoes and a glass of red wine",
+        "piatto-hamburger": "Angus burger with French fries",
+        "pizza": "La delicata pizza with bresaola and lemon ricotta",
+        "pizza-tavola": "La delicata pizza served at the table",
+        "piatto-strangolapreti-alto": "Strangolapreti with mountain butter",
+        "piatto-tagliata-alto": "Sliced beef with potatoes and a glass of red wine",
+        "piatto-hamburger-alto": "Angus burger with French fries",
+        "pizza-alto": "La delicata pizza with bresaola and lemon ricotta"
+      }
     }
   },
   "valdisole": {
@@ -517,7 +543,7 @@
         "p": [
           "This website does not use its own cookies, profiling cookies or analytics tools.",
           "The Google Maps map loads only if you click \"Show the map\": from then on Google may set its own cookies. Links to Google Maps open Google's website and the WhatsApp link opens WhatsApp (Meta), each under its own privacy policy.",
-          "Some photos on the home page and the restaurant page are currently loaded from the website locandaelisa.it: when you open those pages your browser sends your IP address to that website. We will replace them with photos hosted by us."
+          "The garden photo on the restaurant page is currently loaded from the website locandaelisa.it: when you open that page your browser sends your IP address to that website. We will replace it with a photo hosted by us."
         ]
       },
       {

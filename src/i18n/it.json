@@ -287,6 +287,32 @@
       "submit": "Invia la richiesta",
       "sent": "Grazie! Abbiamo ricevuto la tua richiesta. Vi risponderemo il prima possibile.",
       "orWhatsapp": "Preferisci WhatsApp?"
+    },
+    "photos": {
+      "eyebrow": "Galleria",
+      "title": "Dalla cucina alla sala.",
+      "lead": "Piatti e locale come sono davvero: quello che vedi in foto è quello che arriva al tavolo.",
+      "alt": {
+        "locale-bar": "Il bar e la sala sotto il soffitto a volta",
+        "locale-sala": "La sala del ristorante con il soffitto a volta",
+        "locale-sala-quadro": "Tavoli apparecchiati nella saletta",
+        "locale-angolo": "Angolo con panca in legno e orologio a forma di aereo",
+        "locale-bancone": "Il bancone del bar",
+        "locale-tappi": "Parete di tappi di sughero accanto ai tavoli",
+        "cucina-mamma": "La mamma in cucina mentre prepara il risotto",
+        "cucina-forno-pizza": "Pizza appena uscita dal forno",
+        "piatto-strangolapreti": "Strangolapreti al burro di malga",
+        "piatto-risotto": "Risotto rosso di malga con mirtilli e pancetta croccante",
+        "piatto-salmone": "Carpaccio di salmone affumicato con mousse di ricotta al limone",
+        "piatto-tagliata": "Tagliata di manzo con patate e un calice di rosso",
+        "piatto-hamburger": "Hamburger di Angus con patate fritte",
+        "pizza": "Pizza La delicata con bresaola e ricotta al limone",
+        "pizza-tavola": "La delicata servita al tavolo",
+        "piatto-strangolapreti-alto": "Strangolapreti al burro di malga",
+        "piatto-tagliata-alto": "Tagliata di manzo con patate e un calice di rosso",
+        "piatto-hamburger-alto": "Hamburger di Angus con patate fritte",
+        "pizza-alto": "Pizza La delicata con bresaola e ricotta al limone"
+      }
     }
   },
   "valdisole": {
@@ -517,7 +543,7 @@
         "p": [
           "Questo sito non usa cookie propri, cookie di profilazione né strumenti di statistica.",
           "La mappa di Google Maps viene caricata solo se clicchi su \"Mostra la mappa\": da quel momento Google può impostare i suoi cookie. I link a Google Maps aprono il sito di Google e il link WhatsApp apre WhatsApp (Meta), ognuno con la sua informativa.",
-          "Alcune foto della home e della pagina del ristorante sono per ora caricate dal sito locandaelisa.it: aprendo quelle pagine il tuo browser comunica a quel sito il tuo indirizzo IP. Le sostituiremo con foto ospitate da noi."
+          "La foto del giardino nella pagina del ristorante è per ora caricata dal sito locandaelisa.it: aprendo quella pagina il tuo browser comunica a quel sito il tuo indirizzo IP. La sostituiremo con una foto ospitata da noi."
         ]
       },
       {

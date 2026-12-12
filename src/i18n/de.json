@@ -287,6 +287,32 @@
       "submit": "Anfrage senden",
       "sent": "Danke! Wir haben Ihre Anfrage erhalten. Wir antworten Ihnen so schnell wie möglich.",
       "orWhatsapp": "Lieber per WhatsApp?"
+    },
+    "photos": {
+      "eyebrow": "Galerie",
+      "title": "Aus der Küche an Ihren Tisch.",
+      "lead": "Gerichte und Gasträume, wie sie wirklich sind: Was Sie hier sehen, kommt auch auf Ihren Tisch.",
+      "alt": {
+        "locale-bar": "Bar und Gastraum unter dem Gewölbe",
+        "locale-sala": "Der Gastraum mit Gewölbedecke",
+        "locale-sala-quadro": "Gedeckte Tische im kleinen Gastraum",
+        "locale-angolo": "Ecke mit Holzbank und Flugzeuguhr",
+        "locale-bancone": "Die Bartheke",
+        "locale-tappi": "Eine Wand aus Weinkorken neben den Tischen",
+        "cucina-mamma": "Die Mama in der Küche beim Risotto",
+        "cucina-forno-pizza": "Pizza frisch aus dem Ofen",
+        "piatto-strangolapreti": "Strangolapreti mit Almbutter",
+        "piatto-risotto": "Risotto mit Teroldego, Heidelbeeren und knusprigem Speck",
+        "piatto-salmone": "Räucherlachs-Carpaccio mit Zitronen-Ricotta-Mousse",
+        "piatto-tagliata": "Tagliata vom Rind mit Kartoffeln und einem Glas Rotwein",
+        "piatto-hamburger": "Angus-Burger mit Pommes frites",
+        "pizza": "Pizza La delicata mit Bresaola und Zitronen-Ricotta",
+        "pizza-tavola": "Pizza La delicata am Tisch serviert",
+        "piatto-strangolapreti-alto": "Strangolapreti mit Almbutter",
+        "piatto-tagliata-alto": "Tagliata vom Rind mit Kartoffeln und einem Glas Rotwein",
+        "piatto-hamburger-alto": "Angus-Burger mit Pommes frites",
+        "pizza-alto": "Pizza La delicata mit Bresaola und Zitronen-Ricotta"
+      }
     }
   },
   "valdisole": {
@@ -517,7 +543,7 @@
         "p": [
           "Diese Website verwendet keine eigenen Cookies, keine Profiling-Cookies und keine Statistik-Tools.",
           "Die Google-Maps-Karte wird nur geladen, wenn Sie auf \"Karte anzeigen\" klicken: Ab dann kann Google eigene Cookies setzen. Links zu Google Maps öffnen die Website von Google und der WhatsApp-Link öffnet WhatsApp (Meta), jeweils mit eigener Datenschutzerklärung.",
-          "Einige Fotos auf der Startseite und der Restaurantseite werden derzeit von der Website locandaelisa.it geladen: Beim Öffnen dieser Seiten übermittelt Ihr Browser Ihre IP-Adresse an diese Website. Wir werden sie durch Fotos auf unserem eigenen Server ersetzen."
+          "Das Gartenfoto auf der Restaurantseite wird derzeit von der Website locandaelisa.it geladen: Beim Öffnen dieser Seite übermittelt Ihr Browser Ihre IP-Adresse an diese Website. Wir werden es durch ein Foto auf unserem eigenen Server ersetzen."
         ]
       },
       {
